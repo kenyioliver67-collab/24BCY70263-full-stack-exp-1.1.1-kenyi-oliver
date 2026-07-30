@@ -1,70 +1,188 @@
-# Getting Started with Create React App
+# Dynamic Post Composer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Overview
 
-## Available Scripts
+The **Dynamic Post Composer** is a React.js application that allows users to compose social media posts for multiple platforms while enforcing platform-specific character limits. The application provides real-time validation, character counting, and instant feedback to improve the user experience.
 
-In the project directory, you can run:
+This project was developed as part of a laboratory experiment to understand multi-platform content handling and real-time validation using React.js.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Aim
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+To design and develop a dynamic post composer interface supporting multiple platforms with constraint validation.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Objectives
 
-### `npm run build`
+- Understand multi-platform content handling.
+- Implement real-time validation mechanisms.
+- Design a responsive and user-friendly interface.
+- Enforce platform-specific posting constraints.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Features
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Select between multiple social media platforms.
+- Real-time character counter.
+- Platform-specific character limits.
+- Instant validation feedback.
+- Publish button disabled when validation fails.
+- Responsive and clean user interface.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Supported Platforms
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Platform | Character Limit |
+|----------|----------------:|
+| Twitter | 280 |
+| LinkedIn | 3000 |
+| Facebook | 63206 |
+| Instagram | 2200 |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Technologies Used
 
-## Learn More
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Node.js
+- npm
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Project Structure
 
-### Code Splitting
+```
+post-composer/
+│
+├── src/
+│   ├── components/
+│   │   ├── PostComposer.js
+│   │   └── PostComposer.css
+│   │
+│   ├── App.js
+│   └── index.js
+│
+├── package.json
+└── README.md
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+## Installation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Clone the repository
 
-### Making a Progressive Web App
+```bash
+git clone https://github.com/your-username/post-composer.git
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Navigate into the project
 
-### Advanced Configuration
+```bash
+cd post-composer
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Install dependencies
 
-### Deployment
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Run the application
 
-### `npm run build` fails to minify
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+The application will start on:
+
+```
+http://localhost:3000
+```
+
+---
+
+## Usage
+
+1. Launch the application.
+2. Select a social media platform.
+3. Enter your post in the text area.
+4. Monitor the live character count.
+5. Receive instant validation feedback.
+6. Publish the post only if it meets the platform's character limit.
+
+---
+
+## Validation Rules
+
+- Character count updates in real time.
+- The selected platform determines the maximum allowed characters.
+- A success message is displayed when the post is valid.
+- An error message is displayed when the limit is exceeded.
+- The Publish button is disabled for invalid posts.
+
+---
+
+## Expected Output
+
+The application displays:
+
+- Platform selection dropdown
+- Text area for writing posts
+- Live character counter
+- Validation status
+- Publish button
+- Responsive interface
+
+---
+
+## Future Enhancements
+
+- Image and video upload support.
+- Emoji picker.
+- Hashtag suggestions.
+- Draft saving.
+- Dark mode.
+- Platform-specific formatting.
+- Multiple platform publishing.
+- Backend integration with APIs.
+
+---
+
+## Learning Outcomes
+
+After completing this project, the following concepts are demonstrated:
+
+- React Components
+- React Hooks (`useState`)
+- State Management
+- Event Handling
+- Conditional Rendering
+- Form Validation
+- Responsive UI Design
+- Component-Based Architecture
+
+---
+
+## Author
+
+**Name:** *Your Name*
+
+**Course:** B.Tech – Cyber Security
+
+**Experiment:** Dynamic Post Composer Interface with Platform Validation
+
+---
+
+## License
+
+This project is developed for educational and laboratory purposes.
+Name:Kenyi Oliver
+UID:24BCY70263
